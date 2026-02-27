@@ -1,0 +1,25 @@
+{
+  "name": "mauritania-ramadan-timing",
+  "version": "1.0.0",
+  "description": "تطبيق ويب لتسجيل توقيت الصلاة في شهر رمضان المبارك لموريتانيا",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build required'",
+    "start": "npx serve ."
+  },
+  "keywords": ["ramadan", "prayer-times", "mauritania", "islamic", "web-app"],
+  "author": "abdelsidi",
+  "license": "MIT",
+  "homepage": "https://github.com/abdelsidii/mauritania-ramadan-timing",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abdelsidii/mauritania-ramadan-timing.git"
+  },
+  "bugs": {
+    "url": "https://github.com/abdelsidii/mauritania-ramadan-timing/issues"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
